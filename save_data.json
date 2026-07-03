@@ -1,0 +1,669 @@
+{
+  "save_version": 1,
+  "angel": {
+    "floor": 26,
+    "corruption": 24,
+    "parts": {
+      "머리": {
+        "name": "머리",
+        "hp": 7500,
+        "max_hp": 9999,
+        "base_max_hp": 9999
+      },
+      "코어": {
+        "name": "코어",
+        "hp": 8499,
+        "max_hp": 9999,
+        "base_max_hp": 9999
+      },
+      "날개": {
+        "name": "날개",
+        "hp": 9999,
+        "max_hp": 9999,
+        "base_max_hp": 9999
+      },
+      "왼팔": {
+        "name": "왼팔",
+        "hp": 7999,
+        "max_hp": 9999,
+        "base_max_hp": 9999
+      },
+      "오른팔": {
+        "name": "오른팔",
+        "hp": 9999,
+        "max_hp": 9999,
+        "base_max_hp": 9999
+      },
+      "왼쪽다리": {
+        "name": "왼쪽다리",
+        "hp": 8499,
+        "max_hp": 9999,
+        "base_max_hp": 9999
+      },
+      "오른쪽다리": {
+        "name": "오른쪽다리",
+        "hp": 7498,
+        "max_hp": 9999,
+        "base_max_hp": 9999
+      }
+    },
+    "items": {
+      "깊은 심연의 심장": {
+        "name": "깊은 심연의 심장",
+        "kind": "abyss_heart",
+        "description": "깊고 어두운 심연을 품고 있던 자의 심장. 아직도 멈추지 않고 뛰고 있다.",
+        "count": 24,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {},
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "꺼져버린 잿불": {
+        "name": "꺼져버린 잿불",
+        "kind": "relic",
+        "description": "성자의 잔재. 소지 중 상태이상 저항 +8%.",
+        "count": 1,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {
+          "status_resist": 0.08,
+          "relic_tier": 2
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": "relic_status_resist_up"
+      },
+      "경량 보현근": {
+        "name": "경량 보현근",
+        "kind": "enhance",
+        "description": "날개 구조를 가볍게 보강한다. 상태이상 저항 +3%, 내구도 +5.",
+        "count": 7,
+        "allowed_parts": [
+          "날개"
+        ],
+        "repair_amount": 0,
+        "max_hp_bonus": 5,
+        "stat_bonus": {
+          "status_resist": 0.03
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "선한 자들의 마지막 노래": {
+        "name": "선한 자들의 마지막 노래",
+        "kind": "overdrive",
+        "description": "오버드라이브. 집중전투에서 사용 가능. 반드시 명중하는 성속성 공격. 피해는 현재 천사 공격력의 1.5배.",
+        "count": 4,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {},
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "성속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "백색 감각관": {
+        "name": "백색 감각관",
+        "kind": "enhance",
+        "description": "머리 감각관을 보정한다. 명중률 +3%, 내구도 +4.",
+        "count": 12,
+        "allowed_parts": [
+          "머리"
+        ],
+        "repair_amount": 0,
+        "max_hp_bonus": 4,
+        "stat_bonus": {
+          "accuracy": 0.03
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "검은 감각핵": {
+        "name": "검은 감각핵",
+        "kind": "corrupt_enhance",
+        "description": "심연의 감각을 머리에 심는다. 명중률 +5%, 치명타 배율 +0.15, 내구도 +9. 침식도 +7%.",
+        "count": 7,
+        "allowed_parts": [
+          "머리"
+        ],
+        "repair_amount": 0,
+        "max_hp_bonus": 9,
+        "stat_bonus": {
+          "accuracy": 0.05,
+          "crit_damage": 0.15
+        },
+        "corruption_bonus": 7,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "증오와 악의로 가득찬 가시": {
+        "name": "증오와 악의로 가득찬 가시",
+        "kind": "overdrive",
+        "description": "오버드라이브. 집중전투에서 사용 가능. 반드시 명중하는 악속성 공격. 피해는 현재 천사 공격력의 1.5배.",
+        "count": 4,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {},
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "악속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "안정화 관절": {
+        "name": "안정화 관절",
+        "kind": "enhance",
+        "description": "다리 관절을 안정화한다. 회피율 +2%, 내구도 +5.",
+        "count": 12,
+        "allowed_parts": [
+          "왼쪽다리",
+          "오른쪽다리"
+        ],
+        "repair_amount": 0,
+        "max_hp_bonus": 5,
+        "stat_bonus": {
+          "evasion": 0.02
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "심연 근섬유": {
+        "name": "심연 근섬유",
+        "kind": "corrupt_enhance",
+        "description": "팔을 검은 섬유로 채운다. 공격력 +4, 치명타율 +2%, 내구도 +10. 침식도 +6%.",
+        "count": 10,
+        "allowed_parts": [
+          "왼팔",
+          "오른팔"
+        ],
+        "repair_amount": 0,
+        "max_hp_bonus": 10,
+        "stat_bonus": {
+          "attack": 4,
+          "crit_rate": 0.02
+        },
+        "corruption_bonus": 6,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "얇은 방어판": {
+        "name": "얇은 방어판",
+        "kind": "enhance",
+        "description": "방어 외피를 얇게 덧댄다. 방어력 +1, 내구도 +4.",
+        "count": 11,
+        "allowed_parts": [
+          "머리",
+          "코어",
+          "날개",
+          "왼팔",
+          "오른팔",
+          "왼쪽다리",
+          "오른쪽다리"
+        ],
+        "repair_amount": 0,
+        "max_hp_bonus": 4,
+        "stat_bonus": {
+          "defense": 1
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "처단자의 유해": {
+        "name": "처단자의 유해",
+        "kind": "relic",
+        "description": "성자의 잔재. 소지 중 방어력 +2.",
+        "count": 1,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {
+          "defense": 2,
+          "relic_tier": 2
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": "relic_defense_up"
+      },
+      "수복액": {
+        "name": "수복액",
+        "kind": "repair",
+        "description": "지정한 비파괴 부위의 내구도를 최대 내구도의 40%만큼 회복한다. 파괴된 부위에는 사용할 수 없다.",
+        "count": 33,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {},
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "이형섭식기관": {
+        "name": "이형섭식기관",
+        "kind": "relic",
+        "description": "성자의 잔재. 일반 이형을 쓰러트렸을 경우 무작위 비파괴 부위 하나의 내구도를 최대 내구도의 10%만큼 회복한다.",
+        "count": 1,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {
+          "relic_tier": 1
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": "relic_aberrant_devourer"
+      },
+      "침식 억제제": {
+        "name": "침식 억제제",
+        "kind": "corruption_suppressor",
+        "description": "요람에서만 구매 가능. 사용 시 침식도를 5% 감소시킨다.",
+        "count": 8,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {},
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "재활성 수복핵": {
+        "name": "재활성 수복핵",
+        "kind": "revive",
+        "description": "파괴된 지정 부위를 재활성하고 최대 내구도의 10%만큼 내구를 회복한다.",
+        "count": 10,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {},
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "허무로 울려퍼지는 손": {
+        "name": "허무로 울려퍼지는 손",
+        "kind": "overdrive",
+        "description": "오버드라이브. 집중전투에서 사용 가능. 반드시 명중하는 허무속성 공격. 피해는 현재 천사 공격력의 1.5배.",
+        "count": 2,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {},
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "허무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "허무 골편": {
+        "name": "허무 골편",
+        "kind": "corrupt_enhance",
+        "description": "방어 구조를 비워낸다. 방어력 +3, 내구도 +9. 침식도 +8%.",
+        "count": 3,
+        "allowed_parts": [
+          "머리",
+          "코어",
+          "날개",
+          "왼팔",
+          "오른팔",
+          "왼쪽다리",
+          "오른쪽다리"
+        ],
+        "repair_amount": 0,
+        "max_hp_bonus": 9,
+        "stat_bonus": {
+          "defense": 3
+        },
+        "corruption_bonus": 8,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "바스러져버린 염원": {
+        "name": "바스러져버린 염원",
+        "kind": "cure_all",
+        "description": "사용 시 현재 걸려있는 모든 일반 상태이상을 제거한다.",
+        "count": 10,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {},
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "검은 깃": {
+        "name": "검은 깃",
+        "kind": "corrupt_enhance",
+        "description": "날개를 고치지 않는다. 아래로 가는 법을 가르친다. 날개 내구도 +13, 침식도 +10%.",
+        "count": 3,
+        "allowed_parts": [
+          "날개"
+        ],
+        "repair_amount": 0,
+        "max_hp_bonus": 13,
+        "stat_bonus": {
+          "status_resist": -0.02
+        },
+        "corruption_bonus": 10,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "순백 근섬유": {
+        "name": "순백 근섬유",
+        "kind": "enhance",
+        "description": "팔의 출력 섬유를 보강한다. 공격력 +2, 내구도 +5.",
+        "count": 4,
+        "allowed_parts": [
+          "왼팔",
+          "오른팔"
+        ],
+        "repair_amount": 0,
+        "max_hp_bonus": 5,
+        "stat_bonus": {
+          "attack": 2
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "선한 자의 의지": {
+        "name": "선한 자의 의지",
+        "kind": "relic",
+        "description": "성자의 잔재. 공격 시 성속성 추가 고정 피해 +4.",
+        "count": 1,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {
+          "relic_tier": 3
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "성속성",
+        "fixed_damage": 4,
+        "special_effect": "relic_bonus_damage"
+      },
+      "분노로 끓어오르는 칼날": {
+        "name": "분노로 끓어오르는 칼날",
+        "kind": "relic",
+        "description": "성자의 잔재. 침식도가 오를수록 천사의 공격력이 상승한다. 현재 침식단계 +1만큼 공격력이 상승한다.",
+        "count": 1,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {
+          "relic_tier": 1
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": "relic_corruption_attack"
+      },
+      "방랑하는 자의 송곳니": {
+        "name": "방랑하는 자의 송곳니",
+        "kind": "relic",
+        "description": "성자의 잔재. 소지 중 크리티컬 데미지 배율 +10%.",
+        "count": 1,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {
+          "crit_damage": 0.1,
+          "relic_tier": 2
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": "relic_crit_damage_up"
+      },
+      "뒤틀린 보행근": {
+        "name": "뒤틀린 보행근",
+        "kind": "corrupt_enhance",
+        "description": "다리가 공간의 접힘에 적응한다. 회피율 +4%, 내구도 +10. 침식도 +6%.",
+        "count": 3,
+        "allowed_parts": [
+          "왼쪽다리",
+          "오른쪽다리"
+        ],
+        "repair_amount": 0,
+        "max_hp_bonus": 10,
+        "stat_bonus": {
+          "evasion": 0.04
+        },
+        "corruption_bonus": 6,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": ""
+      },
+      "성녀의 눈": {
+        "name": "성녀의 눈",
+        "kind": "relic",
+        "description": "성자의 잔재. 소지 중 공격력 +3.",
+        "count": 1,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {
+          "attack": 3,
+          "relic_tier": 2
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": "relic_attack_up"
+      },
+      "순교자의 늑골": {
+        "name": "순교자의 늑골",
+        "kind": "relic",
+        "description": "성자의 잔재. 소지 중 크리티컬 확률 +4%, 회피율 +2%.",
+        "count": 1,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {
+          "crit_rate": 0.04,
+          "evasion": 0.02,
+          "relic_tier": 2
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": "relic_crit_evasion"
+      },
+      "깊은 눈동자 속 그림자": {
+        "name": "깊은 눈동자 속 그림자",
+        "kind": "relic",
+        "description": "성자의 잔재. 소지 중 명중률 +8%.",
+        "count": 1,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {
+          "accuracy": 0.08,
+          "relic_tier": 2
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": "relic_accuracy_up"
+      },
+      "길잡이 요정의 편린": {
+        "name": "길잡이 요정의 편린",
+        "kind": "guide_fairy_shard",
+        "description": "사용 시 현재 맵의 심연 관측장치 위치로 천사를 이동시킨다. 집중전투 중에는 사용할 수 없다.",
+        "count": 1,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {},
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": "guide_fairy_shard"
+      },
+      "증오로 단절되는 심상": {
+        "name": "증오로 단절되는 심상",
+        "kind": "relic",
+        "description": "성자의 잔재. 침식도가 오를수록 천사의 방어력이 상승한다. 현재 침식단계 +1만큼 방어력이 상승한다.",
+        "count": 1,
+        "allowed_parts": [],
+        "repair_amount": 0,
+        "max_hp_bonus": 0,
+        "stat_bonus": {
+          "relic_tier": 1
+        },
+        "corruption_bonus": 0,
+        "cures": [],
+        "attribute": "무속성",
+        "fixed_damage": 0,
+        "special_effect": "relic_corruption_defense"
+      }
+    },
+    "equipment": {
+      "머리": {
+        "name": "백색 감각관",
+        "slot": "머리",
+        "attribute": "무속성",
+        "attack": 0,
+        "defense": 0,
+        "accuracy": 0.04,
+        "evasion": 0.0,
+        "crit_rate": 0.0,
+        "crit_damage": 0.0,
+        "status_resist": 0.05,
+        "description": "천사의 시야와 관측 기능을 보조하는 기본 장비."
+      },
+      "왼손": {
+        "name": "순백 절단검",
+        "slot": "왼손",
+        "attribute": "무속성",
+        "attack": 4,
+        "defense": 0,
+        "accuracy": 0.0,
+        "evasion": 0.0,
+        "crit_rate": 0.03,
+        "crit_damage": 0.0,
+        "status_resist": 0.0,
+        "description": "왼손에 장착된 표준 절단 무기."
+      },
+      "오른손": {
+        "name": "순백 관통창",
+        "slot": "오른손",
+        "attribute": "무속성",
+        "attack": 5,
+        "defense": 0,
+        "accuracy": 0.03,
+        "evasion": 0.0,
+        "crit_rate": 0.0,
+        "crit_damage": 0.0,
+        "status_resist": 0.0,
+        "description": "오른손에 장착된 표준 관통 무기."
+      },
+      "왼쪽다리": {
+        "name": "안정화 관절",
+        "slot": "왼쪽다리",
+        "attribute": "무속성",
+        "attack": 0,
+        "defense": 0,
+        "accuracy": 0.0,
+        "evasion": 0.03,
+        "crit_rate": 0.0,
+        "crit_damage": 0.0,
+        "status_resist": 0.0,
+        "description": "보행과 회피를 보조한다."
+      },
+      "오른쪽다리": {
+        "name": "경량 보행근",
+        "slot": "오른쪽다리",
+        "attribute": "무속성",
+        "attack": 0,
+        "defense": 0,
+        "accuracy": 0.0,
+        "evasion": 0.03,
+        "crit_rate": 0.0,
+        "crit_damage": 0.0,
+        "status_resist": 0.0,
+        "description": "보행과 도주를 보조한다."
+      }
+    },
+    "statuses": {},
+    "base_attack": 12,
+    "base_defense": 6,
+    "base_evasion": 0.1,
+    "base_accuracy": 0.85,
+    "base_crit_rate": 0.05,
+    "base_crit_damage": 1.5,
+    "base_status_resist": 0.2,
+    "bonus_attack": 0,
+    "bonus_defense": 0,
+    "bonus_evasion": 0.0,
+    "bonus_accuracy": 0.0,
+    "bonus_crit_rate": 0.0,
+    "bonus_crit_damage": 0.0,
+    "bonus_status_resist": 0.0,
+    "move_count_for_corruption": 2,
+    "aberrant_blood": 1832,
+    "character_name": "세계의 구원자 나루시에",
+    "naru_mode": true,
+    "pod_enhance_purchase_count": 0,
+    "pod_relic_purchase_count": 0,
+    "read_scattered_clues": [
+      "단죄받지 못한 자의 단말마",
+      "단죄하는 침묵의 칼날",
+      "부패하고 썩은 자들의 최후",
+      "순수를 좀먹는 부패",
+      "욕망의 검",
+      "죄어오는 손아귀"
+    ]
+  }
+}
